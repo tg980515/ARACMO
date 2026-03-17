@@ -9,15 +9,17 @@ This is the official implementation for the paper: [An adaptive coevolutionary r
 # Citation
 Please cite our paper if you find it useful in your research:
 
-@article{lai2025elite,
-  title={Elite knowledge transfer within lower-level searches for bilevel optimization},
-  author={Lai, Yutao and Liu, Hai-Lin and Xu, Yukai and Chen, Lei},
+@article{lai2026adaptive,
+  title={An adaptive coevolutionary resource assignment algorithm for constrained multi-objective optimization},
+  author={Lai, Yutao and Fan, Hairu and Liu, Hai-Lin and Sheng, Huangxu},
   journal={Swarm and Evolutionary Computation},
-  volume={98},
-  pages={102097},
-  year={2025},
+  volume={103},
+  pages={102343},
+  year={2026},
   publisher={Elsevier}
 }
+
+
 # Acknowledgement
 [PLATEMO](https://github.com/BIMK/PlatEMO)
 
